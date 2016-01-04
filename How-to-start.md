@@ -5,7 +5,7 @@
  - https://slack.com/
 
 ### github
- - http://git-scm.com/download/win
+ - https://github.com
 
 ### meteor
  - On Windows
