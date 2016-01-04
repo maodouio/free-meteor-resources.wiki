@@ -20,3 +20,5 @@
  - https://atom.io/
 
 ### Git
+ - For windows setup
+  - http://git-scm.com/download/win
