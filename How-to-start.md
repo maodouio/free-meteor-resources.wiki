@@ -2,13 +2,21 @@
 
 ## Install
 ### slack
+ - https://slack.com/
 
 ### github
+ - http://git-scm.com/download/win
 
 ### meteor
+ - On Windows
+  - https://www.meteor.com/install
+ - On OS X or Linux
+  - $ curl https://install.meteor.com | sh
 
 ### robomongo
 
+
 ### Sublime/Atom 
+
 
 ### Git
