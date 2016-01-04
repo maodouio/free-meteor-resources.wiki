@@ -17,6 +17,6 @@
  - http://app.robomongo.org/download.html
 
 ### Sublime/Atom 
-
+ - https://atom.io/
 
 ### Git
